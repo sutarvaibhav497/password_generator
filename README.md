@@ -54,12 +54,12 @@ ctest --output-on-failure
 Use code with caution.
 
 Example Usage
-
-text
+```text
 Please enter password length: 20
 Do you want Uppercase characters to include(y/n): y
 Do you want Lowercase characters to include(y/n): y
 Do you want Digits to include(y/n): y
 Do you want Special characters to include(y/n): n
 k9P2mX7vQ4nL8wR3jT6z
+```
 Use code with caution.
