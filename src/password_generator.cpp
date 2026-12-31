@@ -30,6 +30,10 @@ std::string PasswordGenerator::gen_password(){
 	if(userInput.digits){charset.append(digits);}
 	if(userInput.specials){charset.append(specials);}
 
+	if(charset.empty()){
+		return "";
+	}
+
 	std::random_device rd;
 	std::mt19937 gen(rd());
 	std::uniform_int_distribution<int> dist(0,charset.length()-1);

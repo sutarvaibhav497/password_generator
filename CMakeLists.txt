@@ -25,3 +25,16 @@ target_compile_options(${PROJECT_NAME}
 	-Wpedantic
 )
 
+enable_testing()
+
+add_executable(run_tests
+	tests/test_password_generator.cpp
+	src/password_generator.cpp
+)
+
+target_include_directories(run_tests
+	PRIVATE
+	include
+)
+
+add_test(NAME PasswordGeneratorTest COMMAND run_tests)

@@ -1,6 +1,22 @@
+# Build directories and CMake artifacts
 build/
-.env
-.env.example
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
 
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+password_generator
+run_tests
+
+# IDE / Editor folders
 .vscode/
 .idea/
+*.swp
+
