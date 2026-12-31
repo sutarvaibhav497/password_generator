@@ -1,5 +1,6 @@
 #include "../include/password_generator.hpp"
 #include <iostream>
+#include <random>
 using namespace std;
 
 
@@ -20,6 +21,24 @@ void PasswordGenerator::show_user_inputs(){
 }
 
 std::string PasswordGenerator::gen_password(){
-	return "Genearated Password!";
+	
+
+	std::string charset = "";
+
+	if(userInput.lowercase){charset.append(lower);}
+	if(userInput.uppercase){charset.append(upper);}
+	if(userInput.digits){charset.append(digits);}
+	if(userInput.specials){charset.append(specials);}
+
+	std::random_device rd;
+	std::mt19937 gen(rd());
+	std::uniform_int_distribution<int> dist(0,charset.length()-1);
+	std::string password = "";
+	for(int i = 0; i < userInput.password_length; i++){
+		int index = dist(gen);
+		password.append(1,charset[index]);
+	}
+	
+	return password;
 }
 

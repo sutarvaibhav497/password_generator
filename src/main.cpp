@@ -24,13 +24,14 @@ int main(){
 		userInputs.push_back(ui);
 	}
 
-	inputs.lowercase = true ? userInputs.at(0) == "y" : false;
-	inputs.uppercase = true ? userInputs.at(1) == "y" : false;
+	inputs.uppercase = true ? userInputs.at(0) == "y" : false;
+	inputs.lowercase = true ? userInputs.at(1) == "y" : false;
 	inputs.digits = true ? userInputs.at(2) == "y" : false;
 	inputs.specials = true ? userInputs.at(3) == "y" : false;
 
 	generator.set_user_inputs(inputs);
-	generator.show_user_inputs();
 
+	std::string pass = generator.gen_password();
+	cout << pass << "\n";
 	return 0;
 }
