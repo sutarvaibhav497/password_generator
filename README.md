@@ -25,14 +25,13 @@ password-generator/
 │   └── password_generator.cpp
 └── tests/
     └── test_password_generator.cpp
-
+```
 Prerequisites
 
-• A C++17 (or newer) compatible compiler (g++ or clang++)
-• CMake (version 3.10 or higher)
+- A C++17 (or newer) compatible compiler (g++ or clang++)
+- CMake (version 3.10 or higher)
 
 Build & Run
-
 bash
 # Configure and build the project
 mkdir -p build && cd build
